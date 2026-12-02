@@ -146,7 +146,7 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
   <div class="top-inner">
     <a class="brand" href="https://world.lol">world.lol <small>Clown World farm</small></a>
     <span class="sp"></span>
-    <span class="pill">Last updated <b>Tue Dec 1, 2026, 7:13:46 PM MT (America/Denver)</b></span>
+    <span class="pill">Last updated <b>Tue Dec 1, 2026, 7:18:57 PM MT (America/Denver)</b></span>
     <span class="pill needs zero" title="Nothing on the morning-site path needs Jason at this refresh. Recheck labels if you are unsure.">Needs you <span class="n">0</span></span>
   </div>
 </header>
@@ -154,33 +154,33 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
   <div class="hero">
     <div class="banner">
       <div class="eyebrow">world.lol farm ops</div>
-      <h1 class="status-line">0 running, 173 stuck, gate fix is cancelled</h1>
-      <p class="updated">Last updated Tue Dec 1, 2026, 7:13:46 PM MT (America/Denver)</p>
+      <h1 class="status-line">1 running, 172 stuck, gate fix is cancelled</h1>
+      <p class="updated">Last updated Tue Dec 1, 2026, 7:18:57 PM MT (America/Denver)</p>
       <p class="lede">Live seats and jobs from the Clown World farm, not a demo.
-      0 of 11 builders are coding right now; 0 of 7 readers are reviewing.
+      1 of 11 builders are coding right now; 0 of 7 readers are reviewing.
       Site health sha 470aae6dadb9, mode STAGING_DEMO, buy switch on.</p>
     </div>
   </div>
 
   <div class="stats" aria-label="Snapshot counts">
     <div class="stat go"><div class="n">7</div><div class="l">Merged in last 12 hours</div></div>
-    <div class="stat"><div class="n">0</div><div class="l">Running now</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">Running now</div></div>
     <div class="stat"><div class="n">0</div><div class="l">Fixing or in review</div></div>
     <div class="stat"><div class="n">1</div><div class="l">Queued for a seat</div></div>
-    <div class="stat warn"><div class="n">173</div><div class="l">Stuck, each with a reason</div></div>
-    <div class="stat idle"><div class="n">11 / 7</div><div class="l">Idle builders / readers</div></div>
+    <div class="stat warn"><div class="n">172</div><div class="l">Stuck, each with a reason</div></div>
+    <div class="stat idle"><div class="n">10 / 7</div><div class="l">Idle builders / readers</div></div>
   </div>
 
   <section class="blockers" aria-labelledby="block-title">
     <h2 id="block-title">Current blockers</h2>
-    <ul><li><strong>MERGE GATE</strong> — FAC-15AR19 (issue #9583) is cancelled. merge_rule is still reads.</li><li><strong>BUY SWITCH</strong> — Live /health still shows the buy switch on. Mode is STAGING_DEMO. This is not needed for browse-and-cart testing.</li></ul>
+    <ul><li><strong>MERGE GATE</strong> — FAC-15AR19 (issue #9583) is cancelled. merge_rule is still ci_only.</li><li><strong>BUY SWITCH</strong> — Live /health still shows the buy switch on. Mode is STAGING_DEMO. This is not needed for browse-and-cart testing.</li></ul>
     <div class="health">
       <span class="pill">Buy switch <b>on</b></span>
       <span class="pill">Mode <b>STAGING_DEMO</b></span>
       <span class="pill">Site sha <b>470aae6dadb9</b></span>
       <span class="pill">reads_required <b>2</b></span>
-      <span class="pill">merge_rule <b>reads</b></span>
-      <span class="pill">Farm busy <b>0 / 11</b> builders</span>
+      <span class="pill">merge_rule <b>ci_only</b></span>
+      <span class="pill">Farm busy <b>1 / 11</b> builders</span>
       <a class="pill" href="https://world.lol/health">world.lol/health</a>
       <a class="pill" href="https://github.com/clown-world-lol/clown-terminal/issues/8761">STATE issue #8761</a>
     </div>
@@ -193,14 +193,14 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
 
   <div class="floor" id="floor">
     <section class="panel" aria-labelledby="builders-title">
-      <h2 id="builders-title">Builders <span class="sub">0 working · 11 idle · 11 total</span></h2>
+      <h2 id="builders-title">Builders <span class="sub">1 working · 10 idle · 11 total</span></h2>
       <div class="seat-grid">
         
-        <div class="seat idle builder">
+        <div class="seat working builder">
           <span class="light" aria-hidden="true"></span>
           <div>
             <div class="seat-name">claude-gateb</div>
-            <div class="seat-job">Idle</div>
+            <div class="seat-job">SHELF-WARM1R4 · #9550</div>
             
           </div>
         </div>
@@ -355,7 +355,20 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
     <span class="hint">Live poller inventory. Stuck column is scrollable; the full list is below.</span>
   </div>
   <div class="lanes">
-    <section class="lane"><h3>Building <span class="c">0</span></h3><div class="stack"><p class="hint">None</p></div></section>
+    <section class="lane"><h3>Building <span class="c">1</span></h3><div class="stack">
+        <article class="card is-run" data-state="running" data-lane="store" data-seat="claude-gateb" data-job="SHELF-WARM1R4">
+          <header>
+            <span class="id"><a href="https://github.com/clown-world-lol/clown-terminal/issues/9550">#9550</a> SHELF-WARM1R4</span>
+            
+          </header>
+          <p class="reason">Builder is writing the change now.</p>
+          <footer>
+            <span class="tag seat">claude-gateb</span>
+            <span class="tag">store</span>
+            
+            <span class="when">Tue Dec 1, 2026, 7:18:34 PM MT (America/Denver)</span>
+          </footer>
+        </article></div></section>
     <section class="lane"><h3>Queued <span class="c">1</span></h3><div class="stack">
         <article class="card is-queue" data-state="queued" data-lane="factory" data-seat="unseated" data-job="FAC-07B">
           <header>
@@ -414,7 +427,7 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
           <footer><span class="when">Tue Dec 1, 2026, 8:51:21 AM MT (America/Denver)</span>
           </footer>
         </article></div></section>
-    <section class="lane"><h3>Stuck <span class="c">173</span></h3><div class="stack">
+    <section class="lane"><h3>Stuck <span class="c">172</span></h3><div class="stack">
         <article class="card is-stuck" data-state="stuck" data-lane="conductor" data-seat="claude-portfoliobuilder" data-job="DEEP-1R">
           <header>
             <span class="id"><a href="https://github.com/clown-world-lol/clown-terminal/issues/9555">#9555</a> DEEP-1R</span>
@@ -2547,19 +2560,6 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
             <span class="when">Mon Nov 30, 2026, 9:58:46 PM MT (America/Denver)</span>
           </footer>
         </article>
-        <article class="card is-stuck" data-state="stuck" data-lane="store" data-seat="claude-clownworld-claude" data-job="SHELF-WARM1R4">
-          <header>
-            <span class="id"><a href="https://github.com/clown-world-lol/clown-terminal/issues/9550">#9550</a> SHELF-WARM1R4</span>
-            
-          </header>
-          <p class="reason">The publish gate refused the work after two fix rounds.</p>
-          <footer>
-            <span class="tag seat">claude-clownworld-claude</span>
-            <span class="tag">store</span>
-            
-            <span class="when">Tue Dec 1, 2026, 9:37:45 AM MT (America/Denver)</span>
-          </footer>
-        </article>
         <article class="card is-stuck" data-state="stuck" data-lane="factory" data-seat="claude-tidesmarket" data-job="AG-14">
           <header>
             <span class="id"><a href="https://github.com/clown-world-lol/clown-terminal/issues/9049">#9049</a> AG-14</span>
@@ -2997,7 +2997,7 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
   </div>
 
   <section class="panel" style="margin-bottom:28px">
-    <h2>Every stuck job, grouped by reason <span class="sub">173</span></h2>
+    <h2>Every stuck job, grouped by reason <span class="sub">172</span></h2>
     <section class="group">
               <h3>OpenAI/Codex blocked the PR after two fix rounds. <span class="count">71</span></h3>
               <table><thead><tr><th>Job</th><th>PR</th><th>Last seat</th><th>Lane</th></tr></thead>
@@ -3035,10 +3035,6 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
               <table><thead><tr><th>Job</th><th>PR</th><th>Last seat</th><th>Lane</th></tr></thead>
               <tbody><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/8976">#8976</a> NUKE-C02</td><td>—</td><td>claude-fixerb</td><td>conductor · money</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9226">#9226</a> UN-9086-2</td><td>—</td><td>claude-defiincome</td><td>factory</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9412">#9412</a> SHOP-ROWS2R</td><td>—</td><td>claude-clownworld-tester</td><td>conductor</td></tr></tbody></table>
             </section><section class="group">
-              <h3>The publish gate refused the work after two fix rounds. <span class="count">3</span></h3>
-              <table><thead><tr><th>Job</th><th>PR</th><th>Last seat</th><th>Lane</th></tr></thead>
-              <tbody><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9429">#9429</a> SHELF-WARM1R3</td><td>—</td><td>claude-clownworldlol</td><td>store</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9439">#9439</a> DEEP-1</td><td><a href="https://github.com/clown-world-lol/clown-terminal/pull/9459">#9459</a></td><td>claude-cmd1world</td><td>conductor</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9550">#9550</a> SHELF-WARM1R4</td><td>—</td><td>claude-clownworld-claude</td><td>store</td></tr></tbody></table>
-            </section><section class="group">
               <h3>The pull request has not moved for 12 hours. <span class="count">3</span></h3>
               <table><thead><tr><th>Job</th><th>PR</th><th>Last seat</th><th>Lane</th></tr></thead>
               <tbody><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9049">#9049</a> AG-14</td><td><a href="https://github.com/clown-world-lol/clown-terminal/pull/9158">#9158</a></td><td>claude-tidesmarket</td><td>factory</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9151">#9151</a> UN-9037</td><td><a href="https://github.com/clown-world-lol/clown-terminal/pull/9155">#9155</a></td><td>claude-defiincome</td><td>factory</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9152">#9152</a> UN-9092</td><td><a href="https://github.com/clown-world-lol/clown-terminal/pull/9156">#9156</a></td><td>claude-mad</td><td>factory</td></tr></tbody></table>
@@ -3046,6 +3042,10 @@ footer.foot p { margin: 0 0 8px; max-width: 50rem; line-height: 1.45; }
               <h3>OpenAI/Codex blocked the PR after two fix rounds. Also labelled as waiting for a money OK. <span class="count">2</span></h3>
               <table><thead><tr><th>Job</th><th>PR</th><th>Last seat</th><th>Lane</th></tr></thead>
               <tbody><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9031">#9031</a> AG-5</td><td><a href="https://github.com/clown-world-lol/clown-terminal/pull/9043">#9043</a></td><td>claude-mad</td><td>factory · money</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9048">#9048</a> SECRETS-01</td><td><a href="https://github.com/clown-world-lol/clown-terminal/pull/9050">#9050</a></td><td>claude-cmd1world</td><td>factory · money</td></tr></tbody></table>
+            </section><section class="group">
+              <h3>The publish gate refused the work after two fix rounds. <span class="count">2</span></h3>
+              <table><thead><tr><th>Job</th><th>PR</th><th>Last seat</th><th>Lane</th></tr></thead>
+              <tbody><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9429">#9429</a> SHELF-WARM1R3</td><td>—</td><td>claude-clownworldlol</td><td>store</td></tr><tr><td><a href="https://github.com/clown-world-lol/clown-terminal/issues/9439">#9439</a> DEEP-1</td><td><a href="https://github.com/clown-world-lol/clown-terminal/pull/9459">#9459</a></td><td>claude-cmd1world</td><td>conductor</td></tr></tbody></table>
             </section><section class="group">
               <h3>Google blocked the PR after two fix rounds. <span class="count">1</span></h3>
               <table><thead><tr><th>Job</th><th>PR</th><th>Last seat</th><th>Lane</th></tr></thead>
